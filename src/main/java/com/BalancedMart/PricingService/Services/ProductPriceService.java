@@ -32,13 +32,6 @@ public class ProductPriceService implements ProductPriceServiceInterface{
     private static final int INTERMEDIATE_SCALE = 12;
     private static final int STORE_SCALE = 6;
 
-    @Override
-    public void addPriceInput(String productSku, PriceEntryDto input) {
-        validateInput(input);
-        BigDecimal unitPrice = computeUnitPrice(input); // totalCost / quantity
-        Stats stats = statsMap.computeIfAbsent(productSku, k -> new Stats());
-        stats.addUnitPrice(unitPrice);
-    }
 
     @Override
     public void addPriceInputsBatch(String productSku, List<PriceEntryDto> inputs) {

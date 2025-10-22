@@ -12,7 +12,7 @@
 	<artifactId>PricingService</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>PricingService</name>
-	<description>Procing service for balancedMart application</description>
+	<description>Pricing service for balancedMart application</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -37,6 +37,11 @@
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>com.h2database</groupId>
+			<artifactId>h2</artifactId>
+			<scope>test</scope>
 		</dependency>
 
 		<dependency>

@@ -8,9 +8,6 @@ import java.util.Optional;
 
 public interface ProductPriceServiceInterface {
 
-    // add a single quantity/totalCost input for sku (keeps in-memory stats)
-    void addPriceInput(String productSku, PriceEntryDto input);
-
     // add many inputs at once
     void addPriceInputsBatch(String productSku, List<PriceEntryDto> inputs);
 
